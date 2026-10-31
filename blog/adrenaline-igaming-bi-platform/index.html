@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Adrenaline: A Business Intelligence Platform for the iGaming Industry | Armen Ghazaryan</title>
+    <meta name="description" content="How Armen Ghazaryan founded and built Adrenaline — a BI platform that connected CRM, analytics and affiliate data into a single source of truth for iGaming partners.">
+    <meta name="keywords" content="Adrenaline BI platform, iGaming business intelligence, iGaming analytics, Power BI PostgreSQL, single source of truth, Armen Ghazaryan, product owner case study">
+    <meta name="author" content="Armen Ghazaryan">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <link rel="canonical" href="https://armenghazaryan.am/blog/adrenaline-igaming-bi-platform/">
+    <link rel="alternate" type="application/rss+xml" title="Armen Ghazaryan — Blog" href="https://armenghazaryan.am/blog/feed.xml">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Armen Ghazaryan">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://armenghazaryan.am/blog/adrenaline-igaming-bi-platform/">
+    <meta property="og:title" content="Building Adrenaline: A Business Intelligence Platform for the iGaming Industry | Armen Ghazaryan">
+    <meta property="og:description" content="How Armen Ghazaryan founded and built Adrenaline — a BI platform that connected CRM, analytics and affiliate data into a single source of truth for iGaming partners.">
+    <meta property="og:image" content="https://armenghazaryan.am/blog/banners/adrenaline-igaming-bi-platform.png">
+    <meta property="og:image:alt" content="Building Adrenaline: A Business Intelligence Platform for the iGaming Industry">
+    <meta property="article:published_time" content="2026-10-31T06:00:00+00:00">
+    <meta property="article:modified_time" content="2026-10-31T06:00:00+00:00">
+    <meta property="article:author" content="https://armenghazaryan.am/">
+    <meta property="article:section" content="Case Study">
+    <meta property="article:tag" content="Adrenaline BI platform">
+    <meta property="article:tag" content="iGaming business intelligence">
+    <meta property="article:tag" content="iGaming analytics">
+    <meta property="article:tag" content="Power BI PostgreSQL">
+    <meta property="article:tag" content="single source of truth">
+    <meta property="article:tag" content="Armen Ghazaryan">
+    <meta property="article:tag" content="product owner case study">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Building Adrenaline: A Business Intelligence Platform for the iGaming Industry | Armen Ghazaryan">
+    <meta name="twitter:description" content="How Armen Ghazaryan founded and built Adrenaline — a BI platform that connected CRM, analytics and affiliate data into a single source of truth for iGaming partners.">
+    <meta name="twitter:image" content="https://armenghazaryan.am/blog/banners/adrenaline-igaming-bi-platform.png">
+    <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+    <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+    <meta name="theme-color" content="#04070b">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/blog/blog.css">
+    <script defer src="https://analytics.haylingua.am/script.js" data-website-id="2d00661c-aeea-4d6f-b959-da50a0dc0487"></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://armenghazaryan.am/blog/adrenaline-igaming-bi-platform/#article","headline":"Building Adrenaline: A Business Intelligence Platform for the iGaming Industry","description":"How Armen Ghazaryan founded and built Adrenaline — a BI platform that connected CRM, analytics and affiliate data into a single source of truth for iGaming partners.","image":{"@type":"ImageObject","url":"https://armenghazaryan.am/blog/banners/adrenaline-igaming-bi-platform.png","width":1200,"height":630},"datePublished":"2026-10-31T06:00:00+00:00","dateModified":"2026-10-31T06:00:00+00:00","author":{"@type":"Person","@id":"https://armenghazaryan.am/#person","name":"Armen Ghazaryan","alternateName":"Ghazaryan Armen","url":"https://armenghazaryan.am/","image":"https://armenghazaryan.am/headshot.jpeg","jobTitle":"Technical Product Owner, CRM & MarTech","sameAs":["https://am.linkedin.com/in/ghazaryan-armen15","https://github.com/h3l10w0r1d","https://www.instagram.com/armen_g_ag/"]},"publisher":{"@id":"https://armenghazaryan.am/#person"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://armenghazaryan.am/blog/adrenaline-igaming-bi-platform/"},"isPartOf":{"@type":"Blog","@id":"https://armenghazaryan.am/blog/#blog"},"articleSection":"Case Study","keywords":"Adrenaline BI platform, iGaming business intelligence, iGaming analytics, Power BI PostgreSQL, single source of truth, Armen Ghazaryan, product owner case study","wordCount":603,"inLanguage":"en"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://armenghazaryan.am/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://armenghazaryan.am/blog/"},{"@type":"ListItem","position":3,"name":"Building Adrenaline: A Business Intelligence Platform for the iGaming Industry","item":"https://armenghazaryan.am/blog/adrenaline-igaming-bi-platform/"}]}</script>
+</head>
+<body>
+<header class="b-header"><div class="b-wrap b-header-in">
+    <a class="b-logo" href="/" aria-label="Armen Ghazaryan — home"><img src="/logo.png" alt="Armen Ghazaryan logo" width="59" height="34"></a>
+    <nav class="b-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/#projects">Projects</a>
+        <a href="/#contact">Contact</a>
+    </nav>
+</div></header>
+<main class="b-wrap b-narrow">
+    <nav class="b-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><span aria-current="page">Case Study</span></nav>
+    <article>
+        <header class="b-post-head">
+            <span class="b-cat">Case Study</span>
+            <h1>Building Adrenaline: A Business Intelligence Platform for the iGaming Industry</h1>
+            <p class="b-lede">How Armen Ghazaryan founded and built Adrenaline — a BI platform that connected CRM, analytics and affiliate data into a single source of truth for iGaming partners.</p>
+            <div class="b-meta">
+                <img src="/headshot.jpeg" alt="Armen Ghazaryan" width="34" height="34">
+                <span>By <a href="/" rel="author">Armen Ghazaryan</a></span><span>·</span>
+                <time datetime="2026-10-31">Oct 31, 2026</time><span>·</span>
+                <span>3 min read</span>
+            </div>
+        </header>
+        <figure class="b-banner"><img src="/blog/banners/adrenaline-igaming-bi-platform.png" alt="Building Adrenaline: A Business Intelligence Platform for the iGaming Industry — Armen Ghazaryan" width="1200" height="630" fetchpriority="high"></figure>
+        <nav class="b-toc" aria-label="Table of contents"><strong>In this post</strong><ul><li><a href="#the-problem-the-truth-lived-in-a-dozen-tools">The problem: the truth lived in a dozen tools</a></li><li><a href="#one-person-every-hat">One person, every hat</a></li><li><a href="#the-approach-one-pipeline-one-source-of-truth">The approach: one pipeline, one source of truth</a></li><li><a href="#the-outcome">The outcome</a></li><li><a href="#lessons-i-d-keep">Lessons I'd keep</a></li><li><a href="#see-it-for-yourself">See it for yourself</a></li></ul></nav>
+        <div class="b-prose">
+<p>Some projects get assigned to you. <strong>Adrenaline</strong> is the one I picked a fight with the status quo to build. It's a business-intelligence platform tailored to the iGaming industry — and it's fully operational today, with a <a href="https://adrenaline.playtronix.com/demo" target="_blank" rel="noopener">public demo</a> you can explore.</p>
+<p>Here's how it came together, and what I'd tell anyone building an internal data product.</p>
+<h2 id="the-problem-the-truth-lived-in-a-dozen-tools">The problem: the truth lived in a dozen tools</h2>
+<p>After years inside Playtronix, I kept hitting the same wall. The data that mattered lived in silos: the CRM, the analytics tools, the affiliate-management platform, and more. Each tool told a part of the story, none told the whole thing, and there was no single place to see it.</p>
+<p>Reporting meant stitching exports together by hand. That's slow, it's error-prone, and worst of all it means decisions get made on yesterday's numbers — or on whichever spreadsheet someone happened to open.</p>
+<h2 id="one-person-every-hat">One person, every hat</h2>
+<p>Adrenaline was my idea end to end. I wore every hat:</p>
+<ul><li><strong>Founder</strong> — I decided the company needed this layer and made the case for it.</li><li><strong>Product Owner</strong> — I owned the vision, the roadmap and the priorities.</li><li><strong>Developer</strong> — I built it.</li><li><strong>Go-to-market</strong> — I took it to the partners who would use it.</li></ul>
+<p>Doing all four is not something I'd recommend for every project, but for a 0-to-1 internal product it had one big advantage: no hand-offs. The person deciding what to build was the person building it, and the person hearing partner feedback.</p>
+<h2 id="the-approach-one-pipeline-one-source-of-truth">The approach: one pipeline, one source of truth</h2>
+<p>Over roughly seven months I connected every tool Playtronix runs — CRM, analytics, the affiliate platform and the rest — into a single pipeline.</p>
+<p>The hard part wasn't connecting APIs. It was the data itself: fragmented, inconsistent, and named differently in every system. The same partner, player or campaign could exist under three identifiers. So the core work was <strong>modelling</strong> — designing the data around the questions partners actually ask, rather than around how each source system happened to store it.</p>
+<p>The stack was deliberately boring: <strong>PostgreSQL</strong> as the backbone and <strong>Power BI</strong> as the decision-making surface. Boring is good when the goal is trust.</p>
+<h2 id="the-outcome">The outcome</h2>
+<p>Adrenaline replaced scattered, manual reporting with one live decision-making surface that partners rely on. It's fully operational, and it became the single source of truth for the people who use it.</p>
+<h2 id="lessons-i-d-keep">Lessons I'd keep</h2>
+<h3 id="start-from-the-questions-not-the-data">Start from the questions, not the data</h3>
+<p>Before writing a single pipeline, list the ten questions your users ask every week. Model the data to answer those. Everything else is optional.</p>
+<h3 id="naming-is-a-product-decision">Naming is a product decision</h3>
+<p>Half of BI is agreeing what a word means. &quot;Active player&quot;, &quot;conversion&quot;, &quot;revenue&quot; — decide the definitions with the business, write them down, and make the dashboard use exactly those.</p>
+<h3 id="trust-beats-features">Trust beats features</h3>
+<p>A dashboard with three numbers everyone believes is worth more than one with fifty numbers nobody trusts. Reconcile against the source systems early and often, and show your users that you did.</p>
+<h3 id="owning-the-outcome-speeds-everything-up">Owning the outcome speeds everything up</h3>
+<p>When one person owns the vision, the build and the feedback loop, decisions that take weeks in a committee take an afternoon. That's the part of this project I carry into every product role, including my current one as a Technical Product Owner for CRM &amp; MarTech.</p>
+<h2 id="see-it-for-yourself">See it for yourself</h2>
+<p>Explore the <a href="https://adrenaline.playtronix.com/demo" target="_blank" rel="noopener">Adrenaline demo</a>, or read <a href="/blog/who-is-armen-ghazaryan/">more about me and my work</a>. If you're planning a data or BI product and want to compare notes, <a href="https://armenghazaryan.am/#contact">get in touch</a>.</p>
+        </div>
+        <aside class="b-author" aria-label="About the author">
+            <img src="/headshot.jpeg" alt="Armen Ghazaryan" width="64" height="64" loading="lazy">
+            <div>
+                <h2>Armen Ghazaryan</h2>
+                <p>Technical Product Owner for CRM &amp; MarTech at Voveron, freelance web developer since 2022 with 50+ clients, and AI student at Vrije Universiteit Amsterdam. Originally from Yerevan, Armenia.</p>
+                <div class="b-author-links"><a href="/">Portfolio</a><a href="/#contact">Work with me</a><a href="https://am.linkedin.com/in/ghazaryan-armen15" target="_blank" rel="me noopener">LinkedIn</a><a href="https://github.com/h3l10w0r1d" target="_blank" rel="me noopener">GitHub</a></div>
+            </div>
+        </aside>
+    </article>
+</main>
+<section class="b-wrap b-related" aria-label="More posts"><h2>Keep reading</h2><div class="b-grid"><article class="b-card"><a href="/blog/hire-web-developer-armenia/">
+    <img src="/blog/banners/hire-web-developer-armenia.png" alt="Hiring a Web Developer in Armenia: 10 Questions to Ask Before You Sign" width="1200" height="630" loading="lazy" decoding="async">
+    <div class="b-card-body">
+        <span><span class="b-cat">Web Development</span></span>
+        <h3>Hiring a Web Developer in Armenia: 10 Questions to Ask Before You Sign</h3>
+        <p>Hiring a web developer in Armenia? Ten questions — about ownership, tech stack, SEO, languages, payments and support — that separate a reliable developer from an expensive lesson.</p>
+        <span class="b-card-meta"><time datetime="2026-10-24">Oct 24, 2026</time> · 3 min read</span>
+    </div>
+</a></article>
+<article class="b-card"><a href="/blog/who-is-armen-ghazaryan/">
+    <img src="/blog/banners/who-is-armen-ghazaryan.png" alt="Who Is Armen Ghazaryan? Technical Product Owner, Web Developer and AI Student" width="1200" height="630" loading="lazy" decoding="async">
+    <div class="b-card-body">
+        <span><span class="b-cat">About</span></span>
+        <h3>Who Is Armen Ghazaryan? Technical Product Owner, Web Developer and AI Student</h3>
+        <p>Meet Armen Ghazaryan — an Armenian Technical Product Owner for CRM &amp; MarTech at Voveron, a freelance web developer with 50+ clients since 2022, and an AI student at Vrije Universiteit Amsterdam.</p>
+        <span class="b-card-meta"><time datetime="2026-10-17">Oct 17, 2026</time> · 3 min read</span>
+    </div>
+</a></article>
+<article class="b-card"><a href="/blog/website-development-cost-armenia/">
+    <img src="/blog/banners/website-development-cost-armenia.png" alt="Website Development in Armenia: What Actually Drives the Cost (2026 Guide)" width="1200" height="630" loading="lazy" decoding="async">
+    <div class="b-card-body">
+        <span><span class="b-cat">Web Development</span></span>
+        <h3>Website Development in Armenia: What Actually Drives the Cost (2026 Guide)</h3>
+        <p>A web developer's honest guide to website development costs in Armenia — what changes the price of a landing page, business site, online store or web app, and how to get an accurate quote.</p>
+        <span class="b-card-meta"><time datetime="2026-10-17">Oct 17, 2026</time> · 3 min read</span>
+    </div>
+</a></article></div></section>
+<footer class="b-footer"><div class="b-wrap b-footer-in">
+    <span>&copy; 2026 Armen Ghazaryan — Technical Product Owner &amp; Web Developer</span>
+    <nav aria-label="Footer">
+        <a href="/">armenghazaryan.am</a>
+        <a href="/blog/feed.xml">RSS</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="https://am.linkedin.com/in/ghazaryan-armen15" target="_blank" rel="me noopener">LinkedIn</a>
+        <a href="https://github.com/h3l10w0r1d" target="_blank" rel="me noopener">GitHub</a>
+    </nav>
+</div></footer>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

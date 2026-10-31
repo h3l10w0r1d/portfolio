@@ -6,7 +6,15 @@
     <atom:link href="https://armenghazaryan.am/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Product ownership, CRM &amp; MarTech, and web development in Armenia — by Armen Ghazaryan.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 24 Oct 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 31 Oct 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Building Adrenaline: A Business Intelligence Platform for the iGaming Industry</title>
+      <link>https://armenghazaryan.am/blog/adrenaline-igaming-bi-platform/</link>
+      <guid isPermaLink="true">https://armenghazaryan.am/blog/adrenaline-igaming-bi-platform/</guid>
+      <pubDate>Sat, 31 Oct 2026 06:00:00 GMT</pubDate>
+      <category>Case Study</category>
+      <description>How Armen Ghazaryan founded and built Adrenaline — a BI platform that connected CRM, analytics and affiliate data into a single source of truth for iGaming partners.</description>
+    </item>
     <item>
       <title>Hiring a Web Developer in Armenia: 10 Questions to Ask Before You Sign</title>
       <link>https://armenghazaryan.am/blog/hire-web-developer-armenia/</link>
