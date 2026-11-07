@@ -6,7 +6,15 @@
     <atom:link href="https://armenghazaryan.am/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Product ownership, CRM &amp; MarTech, and web development in Armenia — by Armen Ghazaryan.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 31 Oct 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 07 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>From Freelance Web Developer in Yerevan to Technical Product Owner</title>
+      <link>https://armenghazaryan.am/blog/freelance-web-developer-to-product-owner/</link>
+      <guid isPermaLink="true">https://armenghazaryan.am/blog/freelance-web-developer-to-product-owner/</guid>
+      <pubDate>Sat, 07 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Career</category>
+      <description>Armen Ghazaryan's path from freelance web developer in Yerevan to CRM Specialist, Product Owner and Technical Product Owner — and the lessons each step taught.</description>
+    </item>
     <item>
       <title>Building Adrenaline: A Business Intelligence Platform for the iGaming Industry</title>
       <link>https://armenghazaryan.am/blog/adrenaline-igaming-bi-platform/</link>
