@@ -6,7 +6,15 @@
     <atom:link href="https://armenghazaryan.am/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Product ownership, CRM &amp; MarTech, and web development in Armenia — by Armen Ghazaryan.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 07 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 14 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>A Technical SEO Checklist for Armenian Business Websites</title>
+      <link>https://armenghazaryan.am/blog/technical-seo-checklist-armenia/</link>
+      <guid isPermaLink="true">https://armenghazaryan.am/blog/technical-seo-checklist-armenia/</guid>
+      <pubDate>Sat, 14 Nov 2026 06:00:00 GMT</pubDate>
+      <category>SEO</category>
+      <description>A practical technical SEO checklist for businesses in Armenia — crawlable pages, Armenian/Russian/English versions, structured data, Google Business Profile, speed, and getting found by AI search.</description>
+    </item>
     <item>
       <title>From Freelance Web Developer in Yerevan to Technical Product Owner</title>
       <link>https://armenghazaryan.am/blog/freelance-web-developer-to-product-owner/</link>

@@ -3,14 +3,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://armenghazaryan.am/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-14</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://armenghazaryan.am/headshot.jpeg</image:loc><image:title>Armen Ghazaryan — Technical Product Owner &amp; Web Developer</image:title></image:image>
   </url>
   <url>
     <loc>https://armenghazaryan.am/blog/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-14</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://armenghazaryan.am/blog/technical-seo-checklist-armenia/</loc>
+    <lastmod>2026-11-14</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://armenghazaryan.am/blog/banners/technical-seo-checklist-armenia.png</image:loc><image:title>A Technical SEO Checklist for Armenian Business Websites</image:title></image:image>
   </url>
   <url>
     <loc>https://armenghazaryan.am/blog/freelance-web-developer-to-product-owner/</loc>
