@@ -6,7 +6,15 @@
     <atom:link href="https://armenghazaryan.am/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Product ownership, CRM &amp; MarTech, and web development in Armenia — by Armen Ghazaryan.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 14 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 21 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops</title>
+      <link>https://armenghazaryan.am/blog/threejs-3d-portfolio-performance/</link>
+      <guid isPermaLink="true">https://armenghazaryan.am/blog/threejs-3d-portfolio-performance/</guid>
+      <pubDate>Sat, 21 Nov 2026 06:00:00 GMT</pubDate>
+      <category>Engineering</category>
+      <description>The story behind the WebGL hero on armenghazaryan.am — a custom Three.js shader, GSAP scroll effects and a D3 graph — and the performance fixes that stopped it lagging and heating laptops.</description>
+    </item>
     <item>
       <title>A Technical SEO Checklist for Armenian Business Websites</title>
       <link>https://armenghazaryan.am/blog/technical-seo-checklist-armenia/</link>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops | Armen Ghazaryan</title>
+    <meta name="description" content="The story behind the WebGL hero on armenghazaryan.am — a custom Three.js shader, GSAP scroll effects and a D3 graph — and the performance fixes that stopped it lagging and heating laptops.">
+    <meta name="keywords" content="Three.js portfolio, WebGL performance, Three.js performance tips, GSAP ScrollTrigger performance, 3D website Armenia, creative web developer Armenia, Armen Ghazaryan">
+    <meta name="author" content="Armen Ghazaryan">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <link rel="canonical" href="https://armenghazaryan.am/blog/threejs-3d-portfolio-performance/">
+    <link rel="alternate" type="application/rss+xml" title="Armen Ghazaryan — Blog" href="https://armenghazaryan.am/blog/feed.xml">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Armen Ghazaryan">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://armenghazaryan.am/blog/threejs-3d-portfolio-performance/">
+    <meta property="og:title" content="How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops | Armen Ghazaryan">
+    <meta property="og:description" content="The story behind the WebGL hero on armenghazaryan.am — a custom Three.js shader, GSAP scroll effects and a D3 graph — and the performance fixes that stopped it lagging and heating laptops.">
+    <meta property="og:image" content="https://armenghazaryan.am/blog/banners/threejs-3d-portfolio-performance.png">
+    <meta property="og:image:alt" content="How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops">
+    <meta property="article:published_time" content="2026-11-21T06:00:00+00:00">
+    <meta property="article:modified_time" content="2026-11-21T06:00:00+00:00">
+    <meta property="article:author" content="https://armenghazaryan.am/">
+    <meta property="article:section" content="Engineering">
+    <meta property="article:tag" content="Three.js portfolio">
+    <meta property="article:tag" content="WebGL performance">
+    <meta property="article:tag" content="Three.js performance tips">
+    <meta property="article:tag" content="GSAP ScrollTrigger performance">
+    <meta property="article:tag" content="3D website Armenia">
+    <meta property="article:tag" content="creative web developer Armenia">
+    <meta property="article:tag" content="Armen Ghazaryan">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops | Armen Ghazaryan">
+    <meta name="twitter:description" content="The story behind the WebGL hero on armenghazaryan.am — a custom Three.js shader, GSAP scroll effects and a D3 graph — and the performance fixes that stopped it lagging and heating laptops.">
+    <meta name="twitter:image" content="https://armenghazaryan.am/blog/banners/threejs-3d-portfolio-performance.png">
+    <link rel="icon" type="image/x-icon" href="/favicon/favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+    <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+    <meta name="theme-color" content="#04070b">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/blog/blog.css">
+    <script defer src="https://analytics.haylingua.am/script.js" data-website-id="2d00661c-aeea-4d6f-b959-da50a0dc0487"></script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://armenghazaryan.am/blog/threejs-3d-portfolio-performance/#article","headline":"How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops","description":"The story behind the WebGL hero on armenghazaryan.am — a custom Three.js shader, GSAP scroll effects and a D3 graph — and the performance fixes that stopped it lagging and heating laptops.","image":{"@type":"ImageObject","url":"https://armenghazaryan.am/blog/banners/threejs-3d-portfolio-performance.png","width":1200,"height":630},"datePublished":"2026-11-21T06:00:00+00:00","dateModified":"2026-11-21T06:00:00+00:00","author":{"@type":"Person","@id":"https://armenghazaryan.am/#person","name":"Armen Ghazaryan","alternateName":"Ghazaryan Armen","url":"https://armenghazaryan.am/","image":"https://armenghazaryan.am/headshot.jpeg","jobTitle":"Technical Product Owner, CRM & MarTech","sameAs":["https://am.linkedin.com/in/ghazaryan-armen15","https://github.com/h3l10w0r1d","https://www.instagram.com/armen_g_ag/"]},"publisher":{"@id":"https://armenghazaryan.am/#person"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://armenghazaryan.am/blog/threejs-3d-portfolio-performance/"},"isPartOf":{"@type":"Blog","@id":"https://armenghazaryan.am/blog/#blog"},"articleSection":"Engineering","keywords":"Three.js portfolio, WebGL performance, Three.js performance tips, GSAP ScrollTrigger performance, 3D website Armenia, creative web developer Armenia, Armen Ghazaryan","wordCount":792,"inLanguage":"en"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://armenghazaryan.am/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://armenghazaryan.am/blog/"},{"@type":"ListItem","position":3,"name":"How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops","item":"https://armenghazaryan.am/blog/threejs-3d-portfolio-performance/"}]}</script>
+</head>
+<body>
+<header class="b-header"><div class="b-wrap b-header-in">
+    <a class="b-logo" href="/" aria-label="Armen Ghazaryan — home"><img src="/logo.png" alt="Armen Ghazaryan logo" width="59" height="34"></a>
+    <nav class="b-nav" aria-label="Main">
+        <a href="/">Home</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a href="/#projects">Projects</a>
+        <a href="/#contact">Contact</a>
+    </nav>
+</div></header>
+<main class="b-wrap b-narrow">
+    <nav class="b-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><span aria-current="page">Engineering</span></nav>
+    <article>
+        <header class="b-post-head">
+            <span class="b-cat">Engineering</span>
+            <h1>How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops</h1>
+            <p class="b-lede">The story behind the WebGL hero on armenghazaryan.am — a custom Three.js shader, GSAP scroll effects and a D3 graph — and the performance fixes that stopped it lagging and heating laptops.</p>
+            <div class="b-meta">
+                <img src="/headshot.jpeg" alt="Armen Ghazaryan" width="34" height="34">
+                <span>By <a href="/" rel="author">Armen Ghazaryan</a></span><span>·</span>
+                <time datetime="2026-11-21">Nov 21, 2026</time><span>·</span>
+                <span>4 min read</span>
+            </div>
+        </header>
+        <figure class="b-banner"><img src="/blog/banners/threejs-3d-portfolio-performance.png" alt="How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops — Armen Ghazaryan" width="1200" height="630" fetchpriority="high"></figure>
+        <nav class="b-toc" aria-label="Table of contents"><strong>In this post</strong><ul><li><a href="#the-stack">The stack</a></li><li><a href="#problem-1-it-never-stopped-rendering">Problem 1: it never stopped rendering</a></li><li><a href="#problem-2-detecting-weak-devices-is-harder-than-it-looks">Problem 2: detecting &quot;weak&quot; devices is harder than it looks</a></li><li><a href="#problem-3-jank-during-the-intro">Problem 3: jank during the intro</a></li><li><a href="#problem-4-the-bug-that-removed-the-3d-entirely">Problem 4: the bug that removed the 3D entirely</a></li><li><a href="#problem-5-don-t-play-the-intro-behind-the-curtain">Problem 5: don't play the intro behind the curtain</a></li><li><a href="#the-checklist-i-d-give-anyone-adding-webgl-to-a-website">The checklist I'd give anyone adding WebGL to a website</a></li></ul></nav>
+        <div class="b-prose">
+<p>My portfolio at <a href="https://armenghazaryan.am/">armenghazaryan.am</a> opens with a 3D core: a glowing, noise-displaced shape that flies in, ignites, and then follows you down the page as you scroll. People like it. Weak laptops, at first, did not.</p>
+<p>This is how it's built, what went wrong, and the fixes that made it smooth — useful if you're putting WebGL on a site that real people visit.</p>
+<h2 id="the-stack">The stack</h2>
+<ul><li><strong>Three.js</strong> for the 3D hero: an icosahedron with a custom shader that displaces its surface with simplex noise, reconstructs normals so the bumps catch light, and adds a fresnel rim glow and a soft procedural reflection. A particle halo and a spark burst complete the intro.</li><li><strong>GSAP + ScrollTrigger</strong> for scroll-linked parallax and a &quot;spotlight&quot; effect in the case-study section.</li><li><strong>D3-force</strong> for an interactive skills graph you can drag and zoom.</li></ul>
+<p>All three libraries are served from my own domain instead of a CDN, so an ad blocker or a CDN outage can't take the effects down.</p>
+<h2 id="problem-1-it-never-stopped-rendering">Problem 1: it never stopped rendering</h2>
+<p>The first version rendered at full cost forever — even when the tab was in the background, and even when nothing on screen was changing. On a weak machine that means fans spinning and a hot laptop.</p>
+<p>The fixes:</p>
+<ul><li><strong>Pause on hidden tabs.</strong> Listen to <code>visibilitychange</code> and cancel the <code>requestAnimationFrame</code> loop when the document is hidden. Do the same for any 2D canvas effects.</li><li><strong>Skip frames when calm.</strong> Once the intro is done and the user isn't dragging or scrolling into a focus section, the scene is a slow ambient drift. Rendering every second (or third) frame looks identical and halves the GPU work.</li><li><strong>Cap the pixel ratio.</strong> A device pixel ratio of 3 renders nine times the pixels of 1. Capping it around 1.5–1.75 is visually almost free.</li><li><strong>Scale geometry and particles.</strong> Fewer subdivisions and particles on mobile and low-power devices.</li></ul>
+<h2 id="problem-2-detecting-weak-devices-is-harder-than-it-looks">Problem 2: detecting &quot;weak&quot; devices is harder than it looks</h2>
+<p>My first heuristic treated any machine with four or fewer CPU cores as weak. Safari limits what <code>navigator.hardwareConcurrency</code> reports for privacy reasons, so powerful Macs were suddenly getting the low-quality version.</p>
+<p>The better rule: only treat a device as weak when a very low core count is <strong>corroborated</strong> — for example by low <code>deviceMemory</code>, or when that API isn't available to contradict it. Never let one fingerprint-limited number decide quality.</p>
+<h2 id="problem-3-jank-during-the-intro">Problem 3: jank during the intro</h2>
+<p>The intro stuttered even on good machines. Three culprits, all competing for the main thread at the worst moment:</p>
+<ol><li><strong>A loading bar animating <code>width</code>.</strong> That triggers layout every frame. Animating <code>transform: scaleX()</code> instead is compositor-only and stays smooth.</li><li><strong>A physics simulation nobody could see.</strong> D3's force simulation starts ticking the instant it's created — even though the graph sat far below the fold. Now it's frozen on creation and only started by an <code>IntersectionObserver</code> when the section approaches the viewport.</li><li><strong>Dozens of ScrollTriggers created on load.</strong> Each one measures layout. Deferring their creation until the intro finished removed a big synchronous layout burst.</li></ol>
+<h2 id="problem-4-the-bug-that-removed-the-3d-entirely">Problem 4: the bug that removed the 3D entirely</h2>
+<p>At one point the 3D vanished for everyone. I chased GPU context loss, CDNs and Safari quirks — all real things worth handling — but the actual cause was one line in the browser console:</p>
+<blockquote><p>Cannot access 'lowPower' before initialization</p></blockquote>
+<p>A <code>const</code> was read by a function that ran <em>before</em> the line declaring it — JavaScript's temporal dead zone. The module crashed on every load, in every browser. Moving the declaration up fixed it instantly.</p>
+<p>The lesson I keep relearning: <strong>read the console before forming theories.</strong></p>
+<h2 id="problem-5-don-t-play-the-intro-behind-the-curtain">Problem 5: don't play the intro behind the curtain</h2>
+<p>I added a short loading screen so fonts and scripts could settle before the intro. But the 3D animation started on script load — so it played, invisibly, behind the loading screen and was already finished by the time the page appeared. Now the scene builds everything during loading but only starts its clock when the page is revealed.</p>
+<h2 id="the-checklist-i-d-give-anyone-adding-webgl-to-a-website">The checklist I'd give anyone adding WebGL to a website</h2>
+<ul><li>Pause when hidden; skip frames when nothing changes.</li><li>Cap pixel ratio; scale detail by device — carefully.</li><li>Animate <code>transform</code> and <code>opacity</code>, not layout properties.</li><li>Don't run invisible work: start below-the-fold effects lazily.</li><li>Self-host your libraries.</li><li>Handle <code>webglcontextlost</code> and keep a non-3D fallback.</li><li>Keep the real content in HTML so search engines never depend on the canvas.</li></ul>
+<p>If you want a website with a little more wow — without melting your visitors' laptops — <a href="https://armenghazaryan.am/#contact">let's talk</a>. And if SEO is your bigger worry, start with my <a href="/blog/technical-seo-checklist-armenia/">technical SEO checklist for Armenian business websites</a>.</p>
+        </div>
+        <aside class="b-author" aria-label="About the author">
+            <img src="/headshot.jpeg" alt="Armen Ghazaryan" width="64" height="64" loading="lazy">
+            <div>
+                <h2>Armen Ghazaryan</h2>
+                <p>Technical Product Owner for CRM &amp; MarTech at Voveron, freelance web developer since 2022 with 50+ clients, and AI student at Vrije Universiteit Amsterdam. Originally from Yerevan, Armenia.</p>
+                <div class="b-author-links"><a href="/">Portfolio</a><a href="/#contact">Work with me</a><a href="https://am.linkedin.com/in/ghazaryan-armen15" target="_blank" rel="me noopener">LinkedIn</a><a href="https://github.com/h3l10w0r1d" target="_blank" rel="me noopener">GitHub</a></div>
+            </div>
+        </aside>
+    </article>
+</main>
+<section class="b-wrap b-related" aria-label="More posts"><h2>Keep reading</h2><div class="b-grid"><article class="b-card"><a href="/blog/technical-seo-checklist-armenia/">
+    <img src="/blog/banners/technical-seo-checklist-armenia.png" alt="A Technical SEO Checklist for Armenian Business Websites" width="1200" height="630" loading="lazy" decoding="async">
+    <div class="b-card-body">
+        <span><span class="b-cat">SEO</span></span>
+        <h3>A Technical SEO Checklist for Armenian Business Websites</h3>
+        <p>A practical technical SEO checklist for businesses in Armenia — crawlable pages, Armenian/Russian/English versions, structured data, Google Business Profile, speed, and getting found by AI search.</p>
+        <span class="b-card-meta"><time datetime="2026-11-14">Nov 14, 2026</time> · 3 min read</span>
+    </div>
+</a></article>
+<article class="b-card"><a href="/blog/freelance-web-developer-to-product-owner/">
+    <img src="/blog/banners/freelance-web-developer-to-product-owner.png" alt="From Freelance Web Developer in Yerevan to Technical Product Owner" width="1200" height="630" loading="lazy" decoding="async">
+    <div class="b-card-body">
+        <span><span class="b-cat">Career</span></span>
+        <h3>From Freelance Web Developer in Yerevan to Technical Product Owner</h3>
+        <p>Armen Ghazaryan's path from freelance web developer in Yerevan to CRM Specialist, Product Owner and Technical Product Owner — and the lessons each step taught.</p>
+        <span class="b-card-meta"><time datetime="2026-11-07">Nov 7, 2026</time> · 3 min read</span>
+    </div>
+</a></article>
+<article class="b-card"><a href="/blog/adrenaline-igaming-bi-platform/">
+    <img src="/blog/banners/adrenaline-igaming-bi-platform.png" alt="Building Adrenaline: A Business Intelligence Platform for the iGaming Industry" width="1200" height="630" loading="lazy" decoding="async">
+    <div class="b-card-body">
+        <span><span class="b-cat">Case Study</span></span>
+        <h3>Building Adrenaline: A Business Intelligence Platform for the iGaming Industry</h3>
+        <p>How Armen Ghazaryan founded and built Adrenaline — a BI platform that connected CRM, analytics and affiliate data into a single source of truth for iGaming partners.</p>
+        <span class="b-card-meta"><time datetime="2026-10-31">Oct 31, 2026</time> · 3 min read</span>
+    </div>
+</a></article></div></section>
+<footer class="b-footer"><div class="b-wrap b-footer-in">
+    <span>&copy; 2026 Armen Ghazaryan — Technical Product Owner &amp; Web Developer</span>
+    <nav aria-label="Footer">
+        <a href="/">armenghazaryan.am</a>
+        <a href="/blog/feed.xml">RSS</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="https://am.linkedin.com/in/ghazaryan-armen15" target="_blank" rel="me noopener">LinkedIn</a>
+        <a href="https://github.com/h3l10w0r1d" target="_blank" rel="me noopener">GitHub</a>
+    </nav>
+</div></footer>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
