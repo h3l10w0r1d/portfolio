@@ -6,7 +6,15 @@
     <atom:link href="https://armenghazaryan.am/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Product ownership, CRM &amp; MarTech, and web development in Armenia — by Armen Ghazaryan.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 21 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>CRM Customer Journeys That Actually Retain Users: Lessons from iGaming</title>
+      <link>https://armenghazaryan.am/blog/crm-customer-journeys-retention/</link>
+      <guid isPermaLink="true">https://armenghazaryan.am/blog/crm-customer-journeys-retention/</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
+      <category>CRM &amp; MarTech</category>
+      <description>What designing CRM customer journeys, bonus architecture and a multi-country promotion calendar in iGaming taught Armen Ghazaryan about retention — and how to apply it in any industry.</description>
+    </item>
     <item>
       <title>How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops</title>
       <link>https://armenghazaryan.am/blog/threejs-3d-portfolio-performance/</link>
