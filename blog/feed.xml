@@ -6,7 +6,15 @@
     <atom:link href="https://armenghazaryan.am/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Product ownership, CRM &amp; MarTech, and web development in Armenia — by Armen Ghazaryan.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>What Does a Technical Product Owner in CRM &amp; MarTech Actually Do?</title>
+      <link>https://armenghazaryan.am/blog/technical-product-owner-crm-martech/</link>
+      <guid isPermaLink="true">https://armenghazaryan.am/blog/technical-product-owner-crm-martech/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
+      <category>Product</category>
+      <description>A practical look at the Technical Product Owner role in CRM and marketing technology — the backlog, the data, the integrations and the people — from someone doing the job.</description>
+    </item>
     <item>
       <title>CRM Customer Journeys That Actually Retain Users: Lessons from iGaming</title>
       <link>https://armenghazaryan.am/blog/crm-customer-journeys-retention/</link>

@@ -3,14 +3,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://armenghazaryan.am/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://armenghazaryan.am/headshot.jpeg</image:loc><image:title>Armen Ghazaryan — Technical Product Owner &amp; Web Developer</image:title></image:image>
   </url>
   <url>
     <loc>https://armenghazaryan.am/blog/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://armenghazaryan.am/blog/technical-product-owner-crm-martech/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://armenghazaryan.am/blog/banners/technical-product-owner-crm-martech.png</image:loc><image:title>What Does a Technical Product Owner in CRM &amp; MarTech Actually Do?</image:title></image:image>
   </url>
   <url>
     <loc>https://armenghazaryan.am/blog/crm-customer-journeys-retention/</loc>

@@ -21,6 +21,7 @@
 
 ## Blog posts
 
+- [What Does a Technical Product Owner in CRM & MarTech Actually Do?](https://armenghazaryan.am/blog/technical-product-owner-crm-martech/): A practical look at the Technical Product Owner role in CRM and marketing technology — the backlog, the data, the integrations and the people — from someone doing the job.
 - [CRM Customer Journeys That Actually Retain Users: Lessons from iGaming](https://armenghazaryan.am/blog/crm-customer-journeys-retention/): What designing CRM customer journeys, bonus architecture and a multi-country promotion calendar in iGaming taught Armen Ghazaryan about retention — and how to apply it in any industry.
 - [How I Built a 3D Portfolio with Three.js — and Kept It Fast on Weak Laptops](https://armenghazaryan.am/blog/threejs-3d-portfolio-performance/): The story behind the WebGL hero on armenghazaryan.am — a custom Three.js shader, GSAP scroll effects and a D3 graph — and the performance fixes that stopped it lagging and heating laptops.
 - [A Technical SEO Checklist for Armenian Business Websites](https://armenghazaryan.am/blog/technical-seo-checklist-armenia/): A practical technical SEO checklist for businesses in Armenia — crawlable pages, Armenian/Russian/English versions, structured data, Google Business Profile, speed, and getting found by AI search.
