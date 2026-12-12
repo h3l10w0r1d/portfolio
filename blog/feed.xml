@@ -6,7 +6,15 @@
     <atom:link href="https://armenghazaryan.am/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Product ownership, CRM &amp; MarTech, and web development in Armenia — by Armen Ghazaryan.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Why I'm Studying AI at Vrije Universiteit Amsterdam After Years in Product</title>
+      <link>https://armenghazaryan.am/blog/studying-ai-vrije-universiteit-amsterdam/</link>
+      <guid isPermaLink="true">https://armenghazaryan.am/blog/studying-ai-vrije-universiteit-amsterdam/</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 GMT</pubDate>
+      <category>AI &amp; Learning</category>
+      <description>Why Armen Ghazaryan — a Technical Product Owner and web developer from Armenia — chose to study for a BSc in Artificial Intelligence at Vrije Universiteit Amsterdam, and what moving from Yerevan to Amsterdam has been like.</description>
+    </item>
     <item>
       <title>What Does a Technical Product Owner in CRM &amp; MarTech Actually Do?</title>
       <link>https://armenghazaryan.am/blog/technical-product-owner-crm-martech/</link>
